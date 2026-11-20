@@ -73,8 +73,8 @@ I18N.en = {
     "door.callback2": "You walked past a door. The thing in front of you knows.",
 
     // ---- Entity / boss / env event ----
-    "encounter.warning": "⚠ WARNING — {0} ⚠\n\n{1}\n\nRecommended: {2}",
-    "boss.warning": "⚠ BOSS — {0} ⚠\n\n{1}\n\n{2}\n\nRecommended: {3}",
+    "encounter.warning": "⚠ WARNING — {0} ⚠\n\n{1}",
+    "boss.warning": "⚠ BOSS — {0} ⚠\n\n{1}\n\n{2}",
     "env.event": "⚠ ENVIRONMENT — {0} ⚠\n\n{1}",
     "env.success": "You {0}.\n\n{1}",
     "env.successItem": "You {0}.\n\n{1}\n\nYou find: {2} ({3})",
@@ -214,8 +214,8 @@ I18N.zhTW = {
     "door.callback1": "在你身後某處，你略過的那扇門正在嘎吱作響。",
     "door.callback2": "你略過了一扇門。眼前的這個東西知道。",
 
-    "encounter.warning": "⚠ 警告 — {0} ⚠\n\n{1}\n\n建議動作：{2}",
-    "boss.warning": "⚠ BOSS — {0} ⚠\n\n{1}\n\n{2}\n\n建議動作：{3}",
+    "encounter.warning": "⚠ 警告 — {0} ⚠\n\n{1}",
+    "boss.warning": "⚠ BOSS — {0} ⚠\n\n{1}\n\n{2}",
     "env.event": "⚠ 環境事件 — {0} ⚠\n\n{1}",
     "env.success": "你 {0}。\n\n{1}",
     "env.successItem": "你 {0}。\n\n{1}\n\n你撿到：{2}（{3}）",

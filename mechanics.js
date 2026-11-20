@@ -226,7 +226,7 @@ function spawnEntity() {
         const doorCallbackKeys = ["door.callback0", "door.callback1", "door.callback2"];
         desc += "\n\n" + t(pick(doorCallbackKeys));
     }
-    nt("encounter.warning", [entityName.toUpperCase(), desc, entity.action], "entity");
+    nt("encounter.warning", [entityName.toUpperCase(), desc], "entity");
     document.getElementById("actions").innerHTML = `
         <button class="action-btn" onclick="entityEncounter('RUN')">RUN</button>
         <button class="action-btn" onclick="entityEncounter('HIDE')">HIDE</button>
@@ -318,7 +318,7 @@ function spawnBossEncounter() {
     if (window.Audio) window.Audio.bossEncounter();
     state.inBossEncounter = true;
     state.currentBoss = bossName;
-    nt("boss.warning", [bossName.toUpperCase(), boss.intro, boss.desc, boss.action], "entity");
+    nt("boss.warning", [bossName.toUpperCase(), boss.intro, boss.desc], "entity");
     document.getElementById("actions").innerHTML = `
         <button class="action-btn" onclick="bossEncounter('RUN')">RUN</button>
         <button class="action-btn" onclick="bossEncounter('HIDE')">HIDE</button>
